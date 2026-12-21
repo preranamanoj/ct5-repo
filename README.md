@@ -1,6 +1,6 @@
-# Scotia WealthLab — student concept prototype
+# Scot AI  — student concept prototype
 
-A mobile-first, multi-page static website demonstrating a hypothetical AI-powered investing companion designed to work alongside Scotia iTRADE.
+A mobile-first, multi-page static website demonstrating a hypothetical AI-powered investing companion.
 
 > **Unofficial educational prototype.** Not affiliated with Scotiabank. Does not access live financial accounts, make investment recommendations, or execute trades.
 
@@ -34,7 +34,3 @@ The simulator recalculates a fixed-rate compound growth example and redraws its 
 ## What is not implemented
 
 No real AI model, brokerage integration, authentication, personal financial data access, market prediction, or order execution. The 0%, 5%, and 8% investment scenarios are illustrative fixed returns **not** probability-based market forecasts. Results exclude fees, taxes, inflation, and market volatility.
-
-## Pitch idea
-
-“Scotia iTRADE offers investing tools. WealthLab helps beginners understand what investment decisions could mean for their future.”
