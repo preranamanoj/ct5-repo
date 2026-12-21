@@ -1,34 +1,40 @@
+# Scotia WealthLab — student concept prototype
 
-# Scot AI — Interactive Banking Demo
+A mobile-first, multi-page static website demonstrating a hypothetical AI-powered investing companion designed to work alongside Scotia iTRADE.
 
-**Scotiabank × CT5 | AI in Banking Case Competition 2026**
+> **Unofficial educational prototype.** Not affiliated with Scotiabank. Does not access live financial accounts, make investment recommendations, or execute trades.
 
-From Scroll to Secure: Helping Gen Z Turn Financial Advice Into Financial Progress.
+## Run locally
 
-## Project Overview
+Open `index.html` in any modern browser. Alternatively, in VS Code use the **Live Server** extension and select **Open with Live Server**.
 
-Scot AI is a proposed AI-powered banking experience designed to help Gen Z Canadians evaluate financial information and translate insights into actionable financial plans.
+## Deploy on GitHub Pages
 
-## Key Features
+1. Create a GitHub repository and upload all files in this folder (including the `.vscode` folder if desired).
+2. Go to **Settings → Pages** in the GitHub repository.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose `main` and `/ (root)`, then click **Save**.
+5. Open the Pages URL once GitHub finishes publishing.
 
-- **Home:** Financial overview, spending insights and savings progress.
-- **Plan:** Interactive budgeting and spending analysis.
-- **Goals:** Goal-based savings allocation and progress tracking.
-- **For You:** Personalized financial insights and educational recommendations.
-- **Fact or Cap:** A proposed AI-powered verification tool for financial claims encountered on social media.
+## Folder layout
 
-## Proposed AI Architecture
+- `index.html` — dashboard and investment growth simulator.
+- `budget.html` — monthly cash-flow calculator.
+- `research.html` — rule-based educational coach demo.
+- `how-to-use.html` — lessons and demo instructions.
+- `about.html` — concept pitch, innovation, and limitations.
+- `script.js` — shared interactive behavior and math.
+- `style.css` — mobile-first app UI and navigation.
+- `.vscode/settings.json` — VS Code Live Server convenience settings.
 
-| Component | Technology |
-|---|---|
-| Financial Claim Verification | Multimodal LLM + RAG |
-| Transaction Categorization | XGBoost |
-| Cash-Flow Planning | Time-Series Forecasting |
-| Goal Allocation | Constraint-Based Optimization |
-| Personalized Insights | Retrieval-Grounded LLM |
+## What works
 
-## Project Status
+The simulator recalculates a fixed-rate compound growth example and redraws its chart. The budget calculator updates live. The educational coach answers predefined questions, clearly marked as a demonstration.
 
-Developed as an interactive proof of concept for the 2026 AI in Banking Case Competition.
+## What is not implemented
 
-The proposed AI architecture represents a future production implementation. Fact or Cap is a conceptual feature, rather than a live social media integration.
+No real AI model, brokerage integration, authentication, personal financial data access, market prediction, or order execution. The 0%, 5%, and 8% investment scenarios are illustrative fixed returns **not** probability-based market forecasts. Results exclude fees, taxes, inflation, and market volatility.
+
+## Pitch idea
+
+“Scotia iTRADE offers investing tools. WealthLab helps beginners understand what investment decisions could mean for their future.”
