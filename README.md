@@ -32,7 +32,3 @@ Scot AI is a proposed AI-powered banking experience designed to help Gen Z Canad
 Developed as an interactive proof of concept for the 2026 AI in Banking Case Competition.
 
 The proposed AI architecture represents a future production implementation. Fact or Cap is a conceptual feature, rather than a live social media integration.
-
-## Live Demo
-
-Add your demo link here.
