@@ -1,4 +1,4 @@
-# Scot AI  — student concept prototype
+# Scot AI  — student concept prototype (Scotiabank CTS) 
 
 A mobile-first, multi-page static website demonstrating a hypothetical AI-powered investing companion.
 
